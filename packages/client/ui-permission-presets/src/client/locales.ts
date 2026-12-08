@@ -304,3 +304,19 @@ export const accessPt = {
   'auto.confirm.acknowledge': 'Entendo esses riscos e quero continuar',
   'auto.confirm.enable': 'Ativar Auto review',
 } satisfies typeof accessEn
+
+/** Vietnamese copy; keys added after the translation read English. */
+
+const viPartial = {
+  'preset.readOnly': 'Read Only',
+  'preset.workspaceWrite': 'Workspace Write',
+  'preset.fullAccess': 'Full access',
+  'confirm.title': 'Bật Full access?',
+  'confirm.description': 'Full access giảm bước xác nhận và cho phép agent thực hiện trực tiếp nhiều thao tác hơn, kể cả các thao tác nhạy cảm, thay đổi tệp hoặc lệnh bên ngoài. Chỉ dùng khi bạn tin tưởng task hiện tại.',
+  'confirm.acknowledge': 'Tôi hiểu rủi ro và muốn tiếp tục',
+  'confirm.cancel': 'Hủy',
+  'confirm.enable': 'Bật Full access',
+} satisfies Partial<Record<keyof typeof accessEn, string>>
+
+/** Vietnamese dictionary: the translation over the English baseline. */
+export const vi: typeof en = { ...en, ...viPartial }
