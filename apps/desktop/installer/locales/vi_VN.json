@@ -1,6 +1,7 @@
 {
   "nsisLanguage": "VIETNAMESE",
   "strings": {
+    "INSTALLER_UPDATE_WAIT": "Đang cài bản cập nhật. Ứng dụng sẽ tự khởi động lại khi hoàn tất.",
     "INSTALLER_INSTALL": "Cài đặt ngay",
     "INSTALLER_FINISH": "Hoàn tất",
     "INSTALLER_NATIVE_PROGRESS": "Đang chuẩn bị cài đặt… %d%%",
@@ -32,7 +33,18 @@
     "INSTALLER_EXTRACT_SAVED": "Đã lưu báo cáo đầy đủ vào %s",
     "INSTALLER_EXTRACT_UNSAVED": "Không lưu được báo cáo đầy đủ. Hãy dùng Sao chép chi tiết lỗi để giữ lại.",
     "INSTALLER_EXTRACT_COPIED": "Đã sao chép chi tiết lỗi vào clipboard.",
-    "INSTALLER_UPDATE_WAIT": "Đang cài bản cập nhật. Ứng dụng sẽ tự khởi động lại khi hoàn tất."
+    "INSTALLER_UNINSTALL_OWNER": "Fiwen Desktop được cài ở nhiều vị trí",
+    "INSTALLER_UNINSTALL_REGISTRATION": "Một số mục chưa xoá được. Hãy lưu báo cáo để xem chi tiết.",
+    "INSTALLER_UNINSTALL_REGISTERED": "Vị trí cài đặt đã đăng ký:",
+    "INSTALLER_UNINSTALL_SCOPE": "Tiếp tục sẽ xoá thư mục này cùng lệnh, lối tắt và đăng ký trỏ tới nó:",
+    "INSTALLER_UNINSTALL_CONTINUE": "Tiếp tục dọn thư mục gỡ cài đặt",
+    "INSTALLER_UNINSTALL_SAVE": "Lưu báo cáo dọn dẹp…",
+    "INSTALLER_UNINSTALL_SAVE_FAILED": "Không lưu được báo cáo. Hãy chọn vị trí khác.",
+    "INSTALLER_UNINSTALL_INCOMPLETE": "Gỡ cài đặt chưa hoàn tất",
+    "INSTALLER_UNINSTALL_UNSAFE": "Không xác minh được phạm vi xoá. Chưa bắt đầu xoá gì.",
+    "INSTALLER_UNINSTALL_UNKNOWN": "Một thao tác dọn dẹp không trả về kết quả đầy đủ. Đã dừng dọn tiếp.",
+    "INSTALLER_UNINSTALL_BLOCKED": "Không xoá được tệp này. Hãy đóng chương trình có thể đang dùng tệp, kiểm tra quyền truy cập rồi thử lại.",
+    "INSTALLER_UNINSTALL_COMPLETE": "Đã gỡ cài đặt xong"
   },
   "uninstaller": {
     "welcome": "Chào mừng",
