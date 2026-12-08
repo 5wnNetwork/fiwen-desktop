@@ -476,3 +476,25 @@ export const pt = {
   'settings.invalid.parent': 'O caminho não pode conter segmentos “.” ou “..”.',
   'settings.invalid.glob': 'O caminho não pode conter curingas * ? [ ] { } !.',
 } satisfies Record<keyof typeof en, string>
+
+/** Vietnamese copy; keys added after the translation read English. */
+const viPartial = {
+  'shortcut.noSession': 'Hãy chọn một session trước',
+  'type.label': 'Tệp',
+  'guide.title': 'Tệp trong workspace',
+  'guide.description': 'Duyệt các tệp trong workspace của session này',
+  'autoRefresh.enable': 'Bật tự động làm mới',
+  'autoRefresh.disable': 'Tắt tự động làm mới',
+  'entry.other': 'Không phải tệp hay thư mục nên không thể mở.',
+  'error.notFound': 'Thư mục đó không còn tồn tại. Có thể đã bị di chuyển hoặc xóa.',
+  'error.outsideWorkspace': 'Thư mục đó nằm ngoài workspace nên thanh bên sẽ không đọc.',
+  'error.notDirectory': 'Đó không phải thư mục.',
+  'error.unavailable': 'Đọc thất bại: {message}',
+  'entry.noViewer': 'Không có trình xem nào mở được tệp này.',
+  'navigator.show': 'Hiện cây tệp',
+  'navigator.hide': 'Ẩn cây tệp',
+  'navigator.resize': 'Đổi kích thước cây tệp',
+}
+
+/** Vietnamese dictionary: the translation over the English baseline. */
+export const vi: typeof en = { ...en, ...viPartial }

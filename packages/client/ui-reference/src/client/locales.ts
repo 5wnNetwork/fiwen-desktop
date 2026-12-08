@@ -188,3 +188,25 @@ export const pt = {
   'time.months': '{n} mês',
   'time.years': '{n}s',
 } satisfies Record<keyof typeof en, string>
+
+/** Vietnamese copy; keys added after the translation read English. */
+const viPartial = {
+  'section.files': 'Tệp & thư mục',
+  'section.subagents': 'Subagent',
+  'section.sessions': 'Session',
+  'candidate.noCwd': '(không có cwd)',
+  'crumb.root': 'Workspace',
+  'fileOpen.title': 'Không thể mở tệp',
+  'fileOpen.failed': 'Không thể mở “{path}”. Thử lại hoặc đóng thông báo này.',
+  'fileOpen.close': 'Đóng',
+  'fileOpen.retry': 'Thử lại',
+  'time.now': 'bây giờ',
+  'time.minutes': '{n}ph',
+  'time.hours': '{n}g',
+  'time.days': '{n}ng',
+  'time.months': '{n}th',
+  'time.years': '{n}n',
+}
+
+/** Vietnamese dictionary: the translation over the English baseline. */
+export const vi: typeof en = { ...en, ...viPartial }

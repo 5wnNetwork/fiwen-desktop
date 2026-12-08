@@ -409,3 +409,45 @@ export const pt = {
   billingApiKeyHint: 'Usa a chave de API da página Modelos; defina uma primeiro.',
   billingAdvancedOverride: 'Substituído por {fields}',
 } satisfies Record<keyof typeof en, string>
+
+/** Vietnamese copy; keys added after the translation read English. */
+const viPartial = {
+  'title': 'Tìm kiếm web',
+  'description': 'Thiết lập nhà cung cấp tìm kiếm DeepSeek.',
+  'searchGuide': 'Hướng dẫn Search & Fetch',
+  'searchGuideUrl': 'https://api-docs.deepseek.com/guides/search',
+  'apiKeySet': 'Đã cấu hình khóa.',
+  'baseUrl': 'URL gốc Messages API',
+  'baseUrlHint': 'Bao gồm tiền tố API; nhà cung cấp nối thêm {path}. Để trống để dùng địa chỉ chính thức.',
+  'maxUses': 'Số lượt tìm kiếm tối đa mỗi yêu cầu',
+  'maxUsesHint': 'Số lượt tìm kiếm mô hình phụ được chạy trong một yêu cầu Messages. Chỉ áp dụng cho Messages API.',
+  'count': 'Kết quả mỗi lượt tìm',
+  'countHint': 'Số kết quả trả về mỗi truy vấn: số nguyên từ 1 đến 50, mặc định 10. Thiết lập này kiểm soát số kết quả, không phải số lần gọi tìm kiếm. web_search không giữ nhiều nguồn hơn giới hạn kết quả của chính nó.',
+  'overridden': 'Đã ghi đè',
+  'reset': 'Đặt lại về mặc định',
+  'readOnly': 'Bản triển khai này lưu cài đặt ở chế độ chỉ đọc.',
+  'unavailable': 'Plugin này chưa được tải nên hiện không thể cấu hình.',
+  'save': 'Lưu',
+  'saving': 'Đang lưu…',
+  'saveFailed': 'Bản triển khai không chấp nhận các giá trị này; chúng được giữ lại để bạn sửa.',
+  'invalidNumber': 'Nhập một số, hoặc để trống để dùng giá trị mặc định.',
+  'invalidCount': 'Nhập số nguyên từ 1 đến 50, hoặc để trống để dùng giá trị mặc định.',
+  'searchSection': 'Nhà cung cấp tìm kiếm web',
+  'fetchSection': 'Nhà cung cấp tải nội dung web',
+  'providerDeepSeek': 'DeepSeek Search API',
+  'providerLegacy': 'DeepSeek (cũ)',
+  'legacyKeyHint': 'Dùng tài khoản đã đăng nhập cho các yêu cầu theo mô hình tài khoản; nếu không thì dùng khóa API này ({ref}), mặc định dùng chung với phần Mô hình.',
+  'invalidMaxUses': 'Nhập một số nguyên dương, hoặc để trống để dùng giá trị mặc định.',
+  'providerLocal': 'Tải trực tiếp',
+  'providerDeepSeekFetch': 'DeepSeek Fetch API',
+  'providerMissing': '{id} (chưa tải)',
+  'providerAuto': 'Tự động',
+  'providersFailed': 'Không tải được danh sách nhà cung cấp nên menu này có thể chưa đầy đủ.',
+  'retry': 'Thử lại',
+  'pluginProviderHint': 'Cấu hình nhà cung cấp này trong phần cài đặt plugin của nó.',
+  'credential': 'Khóa API',
+  'apiKeyUnsetApi': 'Chưa cấu hình khóa.',
+}
+
+/** Vietnamese dictionary: the translation over the English baseline. */
+export const vi: typeof en = { ...en, ...viPartial }

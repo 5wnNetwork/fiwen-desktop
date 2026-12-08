@@ -181,3 +181,28 @@ export const pt = {
   'status.cancelled': 'Cancelado',
   'status.interrupted': 'Interrompido',
 } satisfies Record<keyof typeof en, string>
+
+/** Vietnamese copy; keys added after the translation read English. */
+const viPartial = {
+  'run.title': '{name}',
+  'run.members.one': '{count} thành viên',
+  'run.members.other': '{count} thành viên',
+  'run.empty': 'Chưa có thành viên nào bắt đầu',
+  'phase.unassigned': 'Chưa phân pha',
+  'phase.empty': 'Tên pha trống',
+  'statusCount.running': 'Đang chạy {count}',
+  'statusCount.completed': 'Hoàn thành {count}',
+  'statusCount.failed': 'Thất bại {count}',
+  'statusCount.cancelled': 'Đã hủy {count}',
+  'statusCount.interrupted': 'Bị gián đoạn {count}',
+  'member.empty': 'Tên thành viên trống',
+  'member.open': 'Mở {name}',
+  'status.running': 'Đang chạy',
+  'status.completed': 'Hoàn thành',
+  'status.failed': 'Thất bại',
+  'status.cancelled': 'Đã hủy',
+  'status.interrupted': 'Bị gián đoạn',
+}
+
+/** Vietnamese dictionary: the translation over the English baseline. */
+export const vi: typeof en = { ...en, ...viPartial }

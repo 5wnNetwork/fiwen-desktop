@@ -114,3 +114,20 @@ export const pt = {
   'panels.more': 'Mais',
   'version.copied': 'Versão copiada',
 } satisfies Record<keyof typeof en, string>
+
+/** Vietnamese copy; keys added after the translation read English. */
+const viPartial = {
+  'session.new': 'Session mới',
+  'session.new.label': 'Session mới',
+  'toggle.open': 'Mở thanh bên',
+  'toggle.collapse': 'Thu gọn thanh bên',
+  'panels.label': 'Bảng toàn cục',
+  'panels.unpinTooltip': 'Bỏ ghim khỏi thanh bên trái',
+  'panels.unpin': 'Bỏ ghim {name} khỏi thanh bên',
+  'navigation.label': 'Điều hướng',
+  'panels.more': 'Thêm',
+  'version.copied': 'Đã sao chép phiên bản',
+}
+
+/** Vietnamese dictionary: the translation over the English baseline. */
+export const vi: typeof en = { ...en, ...viPartial }

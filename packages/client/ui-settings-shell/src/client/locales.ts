@@ -161,3 +161,24 @@ export const pt = {
   saveFailed: 'A implantação não aceitou esses valores; eles foram deixados para você corrigir.',
   invalidNumber: 'Insira um número ou deixe em branco para usar o padrão.',
 } satisfies Record<keyof typeof en, string>
+
+/** Vietnamese copy; keys added after the translation read English. */
+const viPartial = {
+  'title': 'Shell',
+  'description': 'Giới hạn thời gian chạy và lượng đầu ra của mỗi lệnh.',
+  'timeoutMs': 'Thời gian chờ lệnh (ms)',
+  'timeoutMsHint': 'Thời gian tối đa một lệnh được chạy trước khi bị kết thúc.',
+  'maxOutputBytes': 'Giới hạn đầu ra mỗi luồng (byte)',
+  'maxOutputBytesHint': 'Đầu ra vượt quá giới hạn sẽ được ghi vào tệp tạm thay vì bị mất.',
+  'overridden': 'Đã ghi đè',
+  'reset': 'Đặt lại về mặc định',
+  'readOnly': 'Bản triển khai này lưu cài đặt ở chế độ chỉ đọc.',
+  'unavailable': 'Plugin này chưa được tải nên hiện không thể cấu hình.',
+  'save': 'Lưu',
+  'saving': 'Đang lưu…',
+  'saveFailed': 'Bản triển khai không chấp nhận các giá trị này; chúng được giữ lại để bạn sửa.',
+  'invalidNumber': 'Nhập một số, hoặc để trống để dùng giá trị mặc định.',
+}
+
+/** Vietnamese dictionary: the translation over the English baseline. */
+export const vi: typeof en = { ...en, ...viPartial }

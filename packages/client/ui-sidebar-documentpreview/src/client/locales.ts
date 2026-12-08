@@ -216,3 +216,14 @@ export const pt = {
   'error.unavailable': 'Falha na leitura: {message}',
   retry: 'Tentar novamente',
 } satisfies Record<keyof typeof en, string>
+
+/** Vietnamese copy; keys added after the translation read English. */
+const viPartial = {
+  'title': 'HTML',
+  'frame': 'Xem trước tài liệu HTML',
+  'loading': 'Đang kết xuất tài liệu...',
+  'failed': 'Không thể xem trước tài liệu HTML này.',
+}
+
+/** Vietnamese dictionary: the translation over the English baseline. */
+export const vi: typeof en = { ...en, ...viPartial }

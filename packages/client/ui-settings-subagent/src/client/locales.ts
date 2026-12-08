@@ -366,3 +366,46 @@ export const pt = {
   subagentModelSelectionConflict: 'Configurações alteradas em outro lugar. Descarte seu rascunho e tente novamente.',
   subagentModelSelectionOff: 'Os subagentes usam padrões configurados ou herdam o modelo do agente pai. As opções de modelo salvas são mantidas.',
 } satisfies Record<keyof typeof en, string>
+
+/** Vietnamese copy; keys added after the translation read English. */
+const viPartial = {
+  'overridden': 'Đã ghi đè',
+  'reset': 'Đặt lại về mặc định',
+  'readOnly': 'Bản triển khai này lưu cài đặt ở chế độ chỉ đọc.',
+  'unavailable': 'Plugin này chưa được tải nên hiện không thể cấu hình.',
+  'save': 'Lưu',
+  'saving': 'Đang lưu…',
+  'saveFailed': 'Bản triển khai không chấp nhận các giá trị này; chúng được giữ lại để bạn sửa.',
+  'subagentTitle': 'Subagent',
+  'subagentDescription': 'Đặt độ sâu đệ quy, số lượng và mô hình của subagent.',
+  'subagentLimitsTitle': 'Giới hạn',
+  'subagentMaxDepth': 'Độ sâu đệ quy tối đa',
+  'subagentDepthHelpLabel': 'Về độ sâu đệ quy tối đa',
+  'subagentDepthHelp': 'Giới hạn số cấp subagent mà một agent có thể tạo.',
+  'subagentDepthZero': 'Tắt subagent',
+  'subagentDepthOne': 'Chỉ agent chính được tạo subagent',
+  'subagentDepthOverride': 'Nếu một công cụ tự định nghĩa độ sâu đệ quy tối đa, cài đặt đó được ưu tiên.',
+  'subagentMaxActive': 'Giới hạn subagent song song',
+  'subagentCapacityHelpLabel': 'Về giới hạn subagent song song',
+  'subagentCapacityHelp': 'Tổng số subagent đang hoạt động dưới cùng một agent chính, trên mọi cấp đệ quy. Không tính agent chính. Yêu cầu khởi động mới bị từ chối khi đạt giới hạn.',
+  'subagentDepthInvalid': 'Nhập số nguyên từ 0 trở lên.',
+  'subagentCapacityInvalid': 'Nhập số nguyên từ 1 trở lên.',
+  'subagentModelSelectionTitle': 'Chọn mô hình',
+  'subagentModelSelectionToggle': 'Cho phép agent chọn mô hình cho subagent',
+  'subagentModelSelectionChoose': 'Khi bật, agent có thể chọn nhà cung cấp, mô hình và mức suy luận cho từng subagent từ các mô hình được phép bên dưới. Chỉ áp dụng cho session mới.',
+  'subagentModelSelectionAllowed': 'Mô hình agent được chọn',
+  'subagentModelSelectionLoading': 'Đang tải mô hình…',
+  'subagentModelSelectionLoadFailed': 'Không thể tải mô hình.',
+  'subagentModelSelectionRetry': 'Thử lại',
+  'subagentModelSelectionPartial': 'Một số nhà cung cấp mô hình không tải được; các lựa chọn đã lưu vẫn có thể gỡ bỏ.',
+  'subagentModelSelectionProviderAccount': 'fiwen',
+  'subagentModelSelectionUnavailable': 'Hiện không khả dụng',
+  'subagentModelSelectionUnavailableGroup': 'Đã lưu nhưng hiện không khả dụng',
+  'subagentModelSelectionEmpty': 'Chưa có nhà cung cấp nào quảng bá mô hình.',
+  'subagentModelSelectionRequired': 'Chọn ít nhất một mô hình trước khi lưu.',
+  'subagentModelSelectionConflict': 'Cài đặt đã thay đổi ở nơi khác. Hãy bỏ bản nháp và thử lại.',
+  'subagentModelSelectionOff': 'Subagent dùng mặc định đã cấu hình hoặc kế thừa mô hình của agent cha. Các lựa chọn đã lưu được giữ lại.',
+}
+
+/** Vietnamese dictionary: the translation over the English baseline. */
+export const vi: typeof en = { ...en, ...viPartial }

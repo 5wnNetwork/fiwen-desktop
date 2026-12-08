@@ -282,3 +282,41 @@ export const pt = {
   'plan.decline': 'Recusar',
   'plan.discuss': 'Solicitar alterações',
 } satisfies Record<keyof typeof en, string>
+
+/** Vietnamese copy; keys added after the translation read English. */
+const viPartial = {
+  'error.incomplete': 'Hãy hoàn thành câu hỏi này trước.',
+  'error.unanswered': 'Hãy chọn một tùy chọn hoặc nhập câu trả lời tùy chỉnh.',
+  'error.unavailable': 'Hiện không thể gửi; thử lại sau ít phút.',
+  'error.resubmit': 'Câu trả lời chưa đến trước khi công việc tiếp tục; hãy gửi lại.',
+  'status.sent': 'Đã gửi câu trả lời; không thể đóng bảng.',
+  'wait.takeTime': 'Cần thời gian',
+  'wait.countdown': 'Tiếp tục sau {seconds}s',
+  'wait.paused': 'Đã tạm dừng · còn {seconds}s',
+  'wait.held': 'Đang chờ bạn trả lời',
+  'wait.continued': 'Công việc đã tiếp tục — bạn vẫn có thể trả lời',
+  'review.status': 'Đã trả lời',
+  'review.skipped': 'Câu hỏi này đã bị bỏ qua.',
+  'reply.label': 'Trả lời các câu hỏi đang chờ trước đó',
+  'reply.answerLabel': 'Trả lời: ',
+  'reply.skipped': 'Đã bỏ qua',
+  'nav.prev': 'Câu hỏi trước',
+  'nav.next': 'Câu hỏi tiếp',
+  'nav.minimize': 'Thu gọn thẻ câu hỏi',
+  'nav.maximize': 'Mở rộng thẻ câu hỏi',
+  'nav.cancel': 'Bỏ qua tất cả câu hỏi',
+  'nav.close': 'Đóng bảng — mở lại từ lời gọi công cụ',
+  'option.recommended': 'Được đề xuất',
+  'custom.placeholder': 'Nhập câu trả lời của bạn',
+  'action.skip': 'Bỏ qua',
+  'action.next': 'Tiếp',
+  'plan.header': 'Đánh giá kế hoạch',
+  'plan.approve': 'Phê duyệt',
+  'plan.decline': 'Từ chối',
+  'plan.discuss': 'Yêu cầu thay đổi',
+  'text.expand': 'Mở rộng',
+  'text.collapse': 'Thu gọn',
+}
+
+/** Vietnamese dictionary: the translation over the English baseline. */
+export const vi: typeof en = { ...en, ...viPartial }

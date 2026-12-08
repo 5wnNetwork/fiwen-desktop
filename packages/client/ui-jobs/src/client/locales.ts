@@ -349,3 +349,44 @@ export const pt = {
   'terminal.expand': 'Mostrar mais {n} linhas',
   'terminal.expandAria': 'Expanda {n} linhas de saída recolhidas',
 } satisfies Record<keyof typeof en, string>
+
+/** Vietnamese copy; keys added after the translation read English. */
+const viPartial = {
+  'list.aria': 'Tác vụ nền',
+  'section.settledCount': 'Đã xong {count}',
+  'section.clear': 'Xóa',
+  'row.expandAria': 'Hiện đầu ra trực tiếp của {label}',
+  'row.collapseAria': 'Ẩn đầu ra trực tiếp của {label}',
+  'kill.stop': 'Dừng tác vụ',
+  'kill.stopAria': 'Dừng tác vụ {label}',
+  'kill.confirm': 'Nhấn lần nữa để xác nhận',
+  'kill.confirmAction': 'Xác nhận dừng',
+  'kill.failed': 'Dừng thất bại',
+  'status.running': 'đang chạy',
+  'status.stopping': 'đang dừng',
+  'status.completed': 'hoàn thành',
+  'status.killed': 'đã hủy',
+  'status.failed': 'thất bại',
+  'duration.seconds': '{seconds}s',
+  'duration.minutes': '{minutes}m {seconds}s',
+  'duration.hours': '{hours}g {minutes}ph',
+  'output.gap': '… đầu ra trước đó đã bị bỏ …',
+  'output.error': 'luồng đầu ra trực tiếp bị gián đoạn: {error}',
+  'terminal.signal': 'tín hiệu {signal}',
+  'terminal.exitCode': 'thoát {code}',
+  'terminal.noExitCode': 'không có mã thoát',
+  'terminal.commandLine': 'Dòng lệnh {n}',
+  'terminal.running': 'đang chạy',
+  'terminal.failed': 'thất bại',
+  'terminal.done': 'xong',
+  'terminal.copy': 'Sao chép',
+  'terminal.copied': 'Đã sao chép',
+  'terminal.noOutput': '(không có đầu ra)',
+  'terminal.collapse': 'Thu gọn',
+  'terminal.collapseAria': 'Thu gọn đầu ra',
+  'terminal.expand': 'Hiện thêm {n} dòng',
+  'terminal.expandAria': 'Mở rộng {n} dòng đầu ra đã thu gọn',
+}
+
+/** Vietnamese dictionary: the translation over the English baseline. */
+export const vi: typeof en = { ...en, ...viPartial }

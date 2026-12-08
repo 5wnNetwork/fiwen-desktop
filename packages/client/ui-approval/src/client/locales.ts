@@ -90,3 +90,11 @@ export const pt = {
   allowOnce: 'Permitir uma vez',
   allowAlways: 'Sempre permitir',
 } satisfies Record<keyof typeof en, string>
+
+/** Vietnamese copy; keys added after the translation read English. */
+const viPartial = {
+  'detail.aria': 'Chi tiết phê duyệt',
+}
+
+/** Vietnamese dictionary: the translation over the English baseline. */
+export const vi: typeof en = { ...en, ...viPartial }

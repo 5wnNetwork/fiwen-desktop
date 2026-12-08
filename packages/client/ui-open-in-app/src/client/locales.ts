@@ -314,3 +314,39 @@ export const pt = {
   'app.filemanager': 'Arquivos',
   'app.terminal': 'Terminais',
 } satisfies Record<keyof typeof en, string>
+
+/** Vietnamese copy; keys added after the translation read English. */
+const viPartial = {
+  'open.title': 'Mở trong {app}',
+  'path.appDefault': '{app} (mặc định)',
+  'path.appsError': 'Không thể tải danh sách ứng dụng',
+  'shortcut.busy': 'Đang mở workspace',
+  'shortcut.unavailable': 'Workspace hiện tại hoặc ứng dụng cục bộ không khả dụng',
+  'open.tooltip': 'Mở cục bộ',
+  'path.open': 'Mở',
+  'path.more': 'Các cách mở khác',
+  'path.reveal': 'Hiện vị trí tệp',
+  'path.openError': 'Không thể mở. Thử lại.',
+  'path.revealError': 'Không thể hiện vị trí tệp. Thử lại.',
+  'app.finder': 'Finder',
+  'app.explorer': 'File Explorer',
+  'app.filemanager': 'Files',
+  'app.terminal': 'Terminal',
+  'menu.openIn': 'Mở trong',
+  'menu.openInSidebar': 'Mở trong thanh bên',
+  'menu.openInFloat': 'Mở trong bảng nổi',
+  'menu.finder': 'Hiện trong Finder',
+  'menu.reveal': 'Hiện trong thư mục',
+  'menu.defaultApp': 'Mở bằng ứng dụng mặc định',
+  'menu.external': 'Mở trong trình duyệt ngoài',
+  'menu.copyLink': 'Sao chép địa chỉ liên kết',
+  'menu.copyPath': 'Sao chép đường dẫn tệp',
+  'menu.copyDirectoryPath': 'Sao chép đường dẫn thư mục',
+  'menu.copied': 'Đã sao chép',
+  'menu.copyFailed': 'Không sao chép được. Hãy kiểm tra nội dung còn sẵn rồi thử lại.',
+  'path.opened': 'Đã mở trên thiết bị khác',
+  'path.revealed': 'Đã hiện vị trí tệp trên thiết bị khác',
+}
+
+/** Vietnamese dictionary: the translation over the English baseline. */
+export const vi: typeof en = { ...en, ...viPartial }

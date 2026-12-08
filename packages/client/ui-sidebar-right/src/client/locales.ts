@@ -344,3 +344,48 @@ export const pt = {
   'tab.guide.more': 'Mais ferramentas',
   'tab.unavailable': 'Nada aqui pode visualizar esse tipo de conteúdo ainda.',
 } satisfies Record<keyof typeof en, string>
+
+/** Vietnamese copy; keys added after the translation read English. */
+const viPartial = {
+  'command.close': 'Đóng trang hoặc cửa sổ hiện tại',
+  'command.refresh': 'Làm mới trang hiện tại',
+  'command.noRefresh': 'Trang này không thể làm mới',
+  'command.toggle': 'Bật/tắt thanh bên phải',
+  'command.fullscreen': 'Bật/tắt toàn màn hình bảng',
+  'command.noSession': 'Hãy chọn một session trước',
+  'command.noFocus': 'Hãy chọn một ngăn thanh bên phải trước',
+  'command.stale': 'Trang đã thay đổi; hãy chọn lại nó',
+  'command.collapsed': 'Hãy mở rộng thanh bên phải trước',
+  'command.float': 'Thao tác này không khả dụng trong bảng nổi',
+  'command.empty': 'Hãy mở một trang trước',
+  'command.budget': 'Tối đa hai ngăn',
+  'command.width': 'Không đủ rộng để tách, hãy mở rộng thanh bên',
+  'chrome.expand': 'Mở thanh bên',
+  'chrome.expandAria': 'Mở thanh bên phải',
+  'chrome.collapse': 'Thu gọn thanh bên',
+  'chrome.collapseAria': 'Thu gọn thanh bên phải',
+  'chrome.toFullscreen': 'Toàn màn hình',
+  'chrome.exitFullscreen': 'Thoát toàn màn hình',
+  'dock.emptyPane': 'Ngăn trống',
+  'dock.splitPane': 'Tách',
+  'dock.splitPaneDisabled': 'Tối đa hai ngăn',
+  'dock.splitPaneNarrow': 'Không đủ rộng để tách, hãy mở rộng thanh bên',
+  'dock.closeTab': 'Đóng',
+  'dock.addTab': 'Thẻ mới',
+  'dock.dockFloat': 'Đưa về thanh bên',
+  'dock.closeFloat': 'Đóng',
+  'dock.drop.center': 'Di chuyển vào đây',
+  'dock.drop.left': 'Thêm tách bên trái',
+  'dock.drop.right': 'Thêm tách bên phải',
+  'dock.drop.top': 'Thêm tách phía trên',
+  'dock.drop.bottom': 'Thêm tách phía dưới',
+  'tab.guide.title': 'Bắt đầu',
+  'tab.unavailable': 'Chưa có gì ở đây xem được loại nội dung này.',
+  'menu.close': 'Đóng',
+  'menu.closeOthers': 'Đóng các tab khác',
+  'menu.closeRight': 'Đóng các tab bên phải',
+  'tab.guide.more': 'Thêm công cụ',
+}
+
+/** Vietnamese dictionary: the translation over the English baseline. */
+export const vi: typeof en = { ...en, ...viPartial }

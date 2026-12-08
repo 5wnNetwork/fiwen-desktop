@@ -101,3 +101,18 @@ export const pt = {
   'row.inspect': 'Inspecionar',
   'menu.userOnly': 'somente usuário',
 } satisfies Record<keyof typeof en, string>
+
+/** Vietnamese copy; keys added after the translation read English. */
+const viPartial = {
+  'row.title': 'Kỹ năng',
+  'row.running': 'Đang tải kỹ năng',
+  'row.preparing': 'Đang chuẩn bị tải kỹ năng',
+  'row.failed': 'Tải kỹ năng thất bại',
+  'row.stopped': 'Đã dừng tải kỹ năng',
+  'row.instructions': 'Hướng dẫn',
+  'row.inspect': 'Kiểm tra',
+  'menu.userOnly': 'chỉ người dùng',
+}
+
+/** Vietnamese dictionary: the translation over the English baseline. */
+export const vi: typeof en = { ...en, ...viPartial }
