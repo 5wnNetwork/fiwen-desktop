@@ -1,6 +1,11 @@
 /** Typed shell copy for every shipped language owned by the Electron shell. */
 
 export const en = {
+  // Optional payloads (Office, runtimes) are offered once and kept for later.
+  payloadTitle: 'Optional features',
+  payloadOffer: 'Download {size} for {features}? The app installs them once and keeps them for later.',
+  payloadDownload: 'Download',
+  payloadFailed: 'The download did not finish. Office features stay unavailable until it succeeds.',
   cliCommandMenu: 'Manage dsh Command…',
   cliCommandTitle: 'Manage dsh Command',
   cliCommandLocation: 'Desktop command: {path}',
@@ -197,6 +202,11 @@ export const en = {
 export type DesktopMessages = { readonly [Key in keyof typeof en]: string }
 
 export const zh = {
+  // Optional payloads (Office, runtimes) are offered once and kept for later.
+  payloadTitle: 'Optional features',
+  payloadOffer: 'Download {size} for {features}? The app installs them once and keeps them for later.',
+  payloadDownload: 'Download',
+  payloadFailed: 'The download did not finish. Office features stay unavailable until it succeeds.',
   cliCommandMenu: '管理 dsh 命令…',
   cliCommandTitle: '管理 dsh 命令',
   cliCommandLocation: 'Desktop 命令：{path}',
@@ -391,6 +401,11 @@ export const zh = {
 
 /** Japanese copy, checked against the English keys. */
 export const ja = {
+  // Optional payloads (Office, runtimes) are offered once and kept for later.
+  payloadTitle: 'Optional features',
+  payloadOffer: 'Download {size} for {features}? The app installs them once and keeps them for later.',
+  payloadDownload: 'Download',
+  payloadFailed: 'The download did not finish. Office features stay unavailable until it succeeds.',
   cliCommandMenu: 'dsh コマンドを管理…',
   cliCommandTitle: 'dsh コマンドを管理',
   cliCommandLocation: 'デスクトップコマンド: {path}',
@@ -585,6 +600,11 @@ export const ja = {
 
 /** Spanish dictionary, checked against the English keys. */
 export const es = {
+  // Optional payloads (Office, runtimes) are offered once and kept for later.
+  payloadTitle: 'Optional features',
+  payloadOffer: 'Download {size} for {features}? The app installs them once and keeps them for later.',
+  payloadDownload: 'Download',
+  payloadFailed: 'The download did not finish. Office features stay unavailable until it succeeds.',
   cliCommandMenu: 'Administrar el comando dsh…',
   cliCommandTitle: 'Administrar el comando dsh',
   cliCommandLocation: 'Comando de escritorio: {path}',
@@ -779,6 +799,11 @@ export const es = {
 
 /** French dictionary, checked against the English keys. */
 export const fr = {
+  // Optional payloads (Office, runtimes) are offered once and kept for later.
+  payloadTitle: 'Optional features',
+  payloadOffer: 'Download {size} for {features}? The app installs them once and keeps them for later.',
+  payloadDownload: 'Download',
+  payloadFailed: 'The download did not finish. Office features stay unavailable until it succeeds.',
   cliCommandMenu: 'Gérer la commande dsh…',
   cliCommandTitle: 'Gérer la commande dsh',
   cliCommandLocation: 'Commande de bureau : {path}',
@@ -973,6 +998,11 @@ export const fr = {
 
 /** German dictionary, checked against the English keys. */
 export const de = {
+  // Optional payloads (Office, runtimes) are offered once and kept for later.
+  payloadTitle: 'Optional features',
+  payloadOffer: 'Download {size} for {features}? The app installs them once and keeps them for later.',
+  payloadDownload: 'Download',
+  payloadFailed: 'The download did not finish. Office features stay unavailable until it succeeds.',
   cliCommandMenu: 'dsh-Befehl verwalten…',
   cliCommandTitle: 'dsh-Befehl verwalten',
   cliCommandLocation: 'Desktop-Befehl: {path}',
@@ -1167,6 +1197,11 @@ export const de = {
 
 /** Russian dictionary, checked against the English keys. */
 export const ru = {
+  // Optional payloads (Office, runtimes) are offered once and kept for later.
+  payloadTitle: 'Optional features',
+  payloadOffer: 'Download {size} for {features}? The app installs them once and keeps them for later.',
+  payloadDownload: 'Download',
+  payloadFailed: 'The download did not finish. Office features stay unavailable until it succeeds.',
   cliCommandMenu: 'Управление командой dsh…',
   cliCommandTitle: 'Управление командой dsh',
   cliCommandLocation: 'Команда Desktop: {path}',
@@ -1361,6 +1396,11 @@ export const ru = {
 
 /** Portuguese dictionary, checked against the English keys. */
 export const pt = {
+  // Optional payloads (Office, runtimes) are offered once and kept for later.
+  payloadTitle: 'Optional features',
+  payloadOffer: 'Download {size} for {features}? The app installs them once and keeps them for later.',
+  payloadDownload: 'Download',
+  payloadFailed: 'The download did not finish. Office features stay unavailable until it succeeds.',
   cliCommandMenu: 'Gerenciar comando dsh…',
   cliCommandTitle: 'Gerenciar comando dsh',
   cliCommandLocation: 'Comando da área de trabalho: {path}',
