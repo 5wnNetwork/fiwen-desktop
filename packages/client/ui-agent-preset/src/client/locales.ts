@@ -383,3 +383,38 @@ export const pt = {
   createPluginMissing: 'O modo criador não está incluído nesta configuração',
 
 } satisfies Record<keyof typeof en, string>
+
+/** Vietnamese copy; keys added after the translation read English. */
+const viPartial = {
+  'builtInGroup': 'Tích hợp sẵn',
+  'customGroup': 'Tùy chỉnh',
+  'sectionIntro': 'Chọn công cụ và cách làm việc của agent. Dùng chế độ Tiêu chuẩn cho tác vụ thường ngày, hoặc chế độ Sáng tạo để thêm khả năng cho DSH.',
+  'seatHint': 'Chọn agent preset cho tác vụ mới của bạn',
+  'headerHint': 'Agent preset đã chọn khi tác vụ này bắt đầu',
+  'nav': 'Agent preset',
+  'setDefault': 'Đặt làm mặc định cho tác vụ mới',
+  'view': 'Xem cấu hình',
+  'presetStandardName': 'Chế độ Tiêu chuẩn',
+  'presetStandardDescription': 'Làm việc với mã, tệp và thông tin. Phù hợp với hầu hết tác vụ, có tìm kiếm, chỉnh sửa, lệnh terminal và các công cụ khác khi cần.',
+  'presetPtcName': 'Chế độ PTC',
+  'presetPtcDescription': 'Bao gồm mọi khả năng của chế độ Tiêu chuẩn. Phù hợp hơn với các tác vụ gọi công cụ theo lô rồi lọc, tổ chức, khử trùng, đếm hoặc tóm tắt kết quả.',
+  'presetMinimalName': 'Chế độ Tối thiểu',
+  'presetMinimalDescription': 'Agent dùng terminal và đọc hình ảnh, có nén ngữ cảnh. Hữu ích để kiểm thử và so sánh hiệu năng cơ bản.',
+  'presetCordisName': 'Chế độ Sáng tạo',
+  'presetCordisDescription': 'Tùy biến DSH qua hội thoại. Để agent viết plugin thêm tính năng hoặc giao diện, hoặc kết hợp công cụ và prompt để tạo chế độ riêng.',
+  'inUse': 'Mặc định tác vụ mới',
+  'noDescription': 'Không có mô tả.',
+  'brokenBadge': 'Tải thất bại',
+  'switchRefused': 'Không thể chuyển sang {name}: {reason}',
+  'standardUnavailable': 'Chế độ Tiêu chuẩn không khả dụng. Hãy khôi phục hoặc chọn chế độ khác.',
+  'close': 'Đóng',
+  'creatorDraft': 'Để agent giúp tôi tạo preset',
+  'createPlugin': 'Để agent tạo plugin',
+  'createPluginDescription': 'Vào chế độ Sáng tạo và tạo plugin DSH của riêng bạn',
+  'createPluginChecking': 'Đang kiểm tra chế độ Sáng tạo có khả dụng không',
+  'createPluginUnavailable': 'Tạm thời không khả dụng. Mở lại menu này để thử lại',
+  'createPluginMissing': 'Cấu hình này không bao gồm chế độ Sáng tạo',
+}
+
+/** Vietnamese dictionary: the translation over the English baseline. */
+export const vi: typeof en = { ...en, ...viPartial }

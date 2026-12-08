@@ -61,3 +61,14 @@ export const pt = {
   saved: 'Preferência salva',
   failed: 'Não foi possível salvar a preferência',
 } satisfies Record<keyof typeof en, string>
+
+/** Vietnamese copy; keys added after the translation read English. */
+const viPartial = {
+  'title': 'Tải Session Log lên khi dùng API mô hình chính thức',
+  'description': 'Giúp cải thiện các mô hình và sản phẩm của Fiwen.',
+  'saved': 'Đã lưu tùy chọn',
+  'failed': 'Không thể lưu tùy chọn',
+}
+
+/** Vietnamese dictionary: the translation over the English baseline. */
+export const vi: typeof en = { ...en, ...viPartial }
