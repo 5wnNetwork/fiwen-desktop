@@ -28,6 +28,7 @@ import {
   type MenuItemConstructorOptions,
 } from 'electron'
 import { resolveDesktopPaths } from './paths.ts'
+import { readChannelOrigins } from './channel-origin.ts'
 import { DesktopProjectManager } from './project-manager.ts'
 import { createDesktopSharedTextures } from './shared-texture/main.ts'
 import { DesktopHostFatalError, DesktopHostProcess, DesktopHostUncleanExitError } from './host-process.ts'
@@ -398,6 +399,14 @@ async function main(): Promise<void> {
     : join(process.resourcesPath, 'runtime', 'primary-runtime')
   const activeProject = paths.profile
   const manager = new DesktopProjectManager(paths, resources)
+  // A packaged build records its channel's backend origins in the manifest. The manifest
+  // wins over an inherited environment: a writable shell rc or launchd value could
+  // otherwise point the dashboard at another origin, which is handed the account token.
+  if (app.isPackaged) {
+    const { origin, dashOrigin } = readChannelOrigins(app.getAppPath())
+    if (origin !== undefined) process.env.FIWEN_ORIGIN = origin
+    if (dashOrigin !== undefined) process.env.FIWEN_DASH_ORIGIN = dashOrigin
+  }
   // Dock and Finder launches inherit only launchd's environment; every Host shares one login-shell read.
   const loginShellRead = new AbortController()
   // The probe runs in its own process group, which outlives Desktop unless the read is aborted.
