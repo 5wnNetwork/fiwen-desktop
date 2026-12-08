@@ -1,4 +1,4 @@
-# DeepSeek Harness Architecture
+# Fiwen Desktop Architecture
 
 English | [中文](architecture.zh.md)
 
